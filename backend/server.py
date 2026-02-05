@@ -159,6 +159,11 @@ async def register(user: UserRegister):
         user_id=user_id
     )
 
+@app.get("/")
+async def root():
+    return {"message": "Backend is running 🚀"}
+
+
 @api_router.post("/auth/login", response_model=TokenResponse)
 async def login(user: UserLogin):
     # Find user

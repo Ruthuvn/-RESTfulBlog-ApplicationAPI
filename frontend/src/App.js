@@ -12,7 +12,6 @@ import { toast } from 'sonner';
 import { PenSquare, LogOut, User, MessageSquare, Calendar, Edit, Trash2, Heart, X, Image as ImageIcon, Menu, ShoppingBag } from 'lucide-react';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
 
 const getAuthHeader = () => {
   const token = localStorage.getItem('token');
